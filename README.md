@@ -193,7 +193,7 @@ Proyek ini dilisensikan di bawah MIT License — bebas digunakan untuk keperluan
 
 ## 👨‍💻 Author
 
-Risnandi Jaya S
+Risnandi
 
 - GitHub: @risnandi-commits
 - Email: risnandjayas@gmail.com
@@ -204,7 +204,7 @@ Risnandi Jaya S
 
 ⭐ Kalau proyek ini bermanfaat, jangan lupa kasih bintang ya! ⭐
 
-Dibuat dengan ❤️ dari [Bandung]
+Dibuat dengan ❤️
 
 </div>
 ---
